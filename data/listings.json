@@ -1,8 +1,26 @@
 {
-  "synced_at": "2026-12-08T18:35:48Z",
+  "synced_at": "2026-12-10T22:53:13Z",
   "source": "https://www.royallepage.ca/fr/search/get-list/property/53785/1/",
-  "count": 25,
+  "count": 26,
   "listings": [
+    {
+      "id": "29717069",
+      "url": "https://www.royallepage.ca/fr/property/quebec/laval-pont-viau/502-500-place-juge-desnoyers/29717069/mls23814133/",
+      "mls": "23814133",
+      "sold": false,
+      "price_label": "699 000 $",
+      "type": "Copropriété",
+      "bedrooms": "2",
+      "bathrooms": "2+0",
+      "address": "502-500 Place Juge-Desnoyers",
+      "city": "Laval (Pont-Viau)",
+      "postal": "H7G 4W7",
+      "photo_remote": "https://rlp.jumplisting.com/photos/29/71/70/69/29717069_0.jpg",
+      "photo": "assets/images/listings/29717069.jpg",
+      "lat": null,
+      "lng": null,
+      "alt": "502-500 Place Juge-Desnoyers Laval (Pont-Viau), QC H7G 4W7"
+    },
     {
       "id": "29594104",
       "url": "https://www.royallepage.ca/fr/property/quebec/saint-jerome/1029-rue-touchette/29594104/mls15708340/",
@@ -220,24 +238,6 @@
       "alt": "638 Rue du Joli-Bois Prévost, QC J0R 1T0"
     },
     {
-      "id": "29016234",
-      "url": "https://www.royallepage.ca/fr/property/quebec/bois-des-filion/335z-335az-boul-adolphe-chapleau/29016234/mls20522931/",
-      "mls": "20522931",
-      "sold": false,
-      "price_label": "649 000 $ +TPS/TVQ $",
-      "type": "Investissement",
-      "bedrooms": "",
-      "bathrooms": "",
-      "address": "335Z - 335AZ Boul. Adolphe-Chapleau",
-      "city": "Bois-Des-Filion",
-      "postal": "J6Z 1Y6",
-      "photo_remote": "https://rlp.jumplisting.com/photos/29/1/62/34/29016234_0.jpg",
-      "photo": "assets/images/listings/29016234.jpg",
-      "lat": null,
-      "lng": null,
-      "alt": "335Z - 335AZ Boul. Adolphe-Chapleau Bois-Des-Filion, QC J6Z 1Y6"
-    },
-    {
       "id": "29017100",
       "url": "https://www.royallepage.ca/fr/property/quebec/bois-des-filion/335-335a-boul-adolphe-chapleau/29017100/mls16857833/",
       "mls": "16857833",
@@ -254,6 +254,24 @@
       "lat": null,
       "lng": null,
       "alt": "335 - 335A Boul. Adolphe-Chapleau Bois-Des-Filion, QC J6Z 1Y6"
+    },
+    {
+      "id": "29016234",
+      "url": "https://www.royallepage.ca/fr/property/quebec/bois-des-filion/335z-335az-boul-adolphe-chapleau/29016234/mls20522931/",
+      "mls": "20522931",
+      "sold": false,
+      "price_label": "649 000 $ +TPS/TVQ $",
+      "type": "Investissement",
+      "bedrooms": "",
+      "bathrooms": "",
+      "address": "335Z - 335AZ Boul. Adolphe-Chapleau",
+      "city": "Bois-Des-Filion",
+      "postal": "J6Z 1Y6",
+      "photo_remote": "https://rlp.jumplisting.com/photos/29/1/62/34/29016234_0.jpg",
+      "photo": "assets/images/listings/29016234.jpg",
+      "lat": null,
+      "lng": null,
+      "alt": "335Z - 335AZ Boul. Adolphe-Chapleau Bois-Des-Filion, QC J6Z 1Y6"
     },
     {
       "id": "28633677",
