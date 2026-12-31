@@ -1,7 +1,7 @@
 {
-  "synced_at": "2026-12-29T20:00:56Z",
+  "synced_at": "2026-12-31T19:54:10Z",
   "source": "https://www.royallepage.ca/fr/search/get-list/property/53785/1/",
-  "count": 26,
+  "count": 25,
   "listings": [
     {
       "id": "29717069",
@@ -110,24 +110,6 @@
       "lat": null,
       "lng": null,
       "alt": "BUR#1-1011 Ch. du Lac-Écho Prévost, QC J0R 1T0"
-    },
-    {
-      "id": "29368212",
-      "url": "https://www.royallepage.ca/fr/property/quebec/prevost/crois-henri-renaud/29368212/mls23130179/",
-      "mls": "23130179",
-      "sold": false,
-      "price_label": "390 000 $",
-      "type": "Terrain",
-      "bedrooms": "",
-      "bathrooms": "",
-      "address": "Crois. Henri-Renaud",
-      "city": "Prévost",
-      "postal": "J0R 1T0",
-      "photo_remote": "https://rlp.jumplisting.com/photos/29/36/82/12/29368212_0.jpg",
-      "photo": "assets/images/listings/29368212.jpg",
-      "lat": null,
-      "lng": null,
-      "alt": "Crois. Henri-Renaud Prévost, QC J0R 1T0"
     },
     {
       "id": "29354212",
